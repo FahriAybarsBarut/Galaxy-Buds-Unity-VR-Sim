@@ -1,0 +1,10 @@
+{
+  "name": "com.archura.budsvr-simulator",
+  "version": "0.1.0",
+  "displayName": "BudsVR Simulator for Unity",
+  "description": "MVP 3DoF headset rotation simulator for Unity using UDP JSON headtracking packets.",
+  "unity": "2021.3",
+  "author": {
+    "name": "Archura"
+  }
+}
